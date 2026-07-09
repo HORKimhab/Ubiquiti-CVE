@@ -1,4 +1,4 @@
-# cve-id
+# Ubiquiti-CVE
 
 
 ## ⚡ Simple Usage
@@ -54,7 +54,7 @@ Note:
 ---
 ## Credit or Reference
 
-- url1
+- https://thehackernews.com/2026/07/ubiquiti-patches-critical-unifi-flaws.html
 
 ---
 
